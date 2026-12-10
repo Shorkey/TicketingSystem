@@ -13,7 +13,7 @@ namespace TicketingSystem.Forms
 
         // Discount types and their rates (same position = same discount)
         private static readonly string[] DiscountTypes = { "None", "Student", "Senior Citizen", "PWD" };
-        private static readonly int[] DiscountRates = { 0, 20, 20, 20 };
+        private static readonly int[] DiscountRates = { 0, 50, 50, 50 };
 
         public FrmReservations()
         {
